@@ -47,7 +47,7 @@ nav a:hover {
 /* Layout pe 2 coloane pentru <main> */
 main {
 	max-width: 1200px;
-	margin: 2rem auto;
+	margin: 2rem auto 3rem;
 	padding: 0 2rem;
 	display: grid;
 	grid-template-columns: 1fr 1fr;
@@ -110,7 +110,60 @@ footer {
 	padding: 1rem 0;
 	background: #35424a;
 	color: white;
-	margin-top: 3rem;
+}
+
+/* Secțiunea de Ceasuri (sub footer, fără JavaScript) */
+.clock-bar {
+	background: #2c373e;
+	color: white;
+	padding: 1rem 2rem;
+	border-radius: 0;
+	box-shadow: none;
+	border-top: 2px solid #e8491d;
+}
+
+.clock-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+}
+
+.clock-box {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}
+
+.clock-left {
+	align-items: flex-start;
+	text-align: left;
+}
+
+.clock-right {
+	align-items: flex-end;
+	text-align: right;
+}
+
+.clock-label {
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #cbd5e1;
+}
+
+.clock-frame-cropped {
+	border: none;
+	width: 115px;
+	height: 50px;
+	overflow: hidden;
+	display: block;
+	background: transparent;
+	object-fit: cover;
+	margin-top: -22px;
+	clip-path: inset(22px 0 0 0);
 }
 
 /* Weather Applications Styling */
@@ -291,6 +344,16 @@ footer {
 	nav ul {
 		flex-wrap: wrap;
 		gap: 0.5rem;
+	}
+
+	.clock-container {
+		flex-direction: column;
+	}
+
+	.clock-left,
+	.clock-right {
+		align-items: center;
+		text-align: center;
 	}
 
 	.input-group {
